@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | E-commerce product page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <nav class="nav">
+        <div class="box_header">
+          <img src="logo.svg">  
+
+          <ul class="ul_menu">
+            <li class="item_menu"><a href="#" class="nav_link">Collections</a></li>
+            <li class="item_menu"><a href="#" class="nav_link">Men</a></li>
+            <li class="item_menu"><a href="#" class="nav_link">Women</a></li>
+            <li class="item_menu"><a href="#" class="nav_link">About</a></li>
+            <li class="item_menu"><a href="#" class="nav_link">Contact</a></li>
+          </ul>
+        </div><!--box_header-->
+
+        <div class="box_header">
+          <button type="button" class="action"><img src="/icon-cart.svg" class="icono">
+            <span class="numero">0</span>
+          </button>
+
+          <img src="image-avatar.png" class="imagen">
+        </div><!--box_header-->
+      </nav>
+    </header>
+
+    <main class="main">
+      <div class="box_carrito">
+              <div class="header_carrito">
+                <h2 class="title_h2">Cart</h2>
+              </div><!--header_carrito-->
+
+              <div class="content_producto" id="contenedor_carrito">
+                  <!-- <div class="grupo_carrito">
+                        <div class="box_header">
+                            <img src="images/image-product-1.jpg" class="imagen_carrito">
+
+                          <div class="box_detalles">
+                            <span class="title">Fall Limited Edition Sneakers</span>
+                            <div>
+                              <span class="title">125</span><span class="title">x 3</span><span class="total">375</span>
+                            </div>
+                          </div>
+
+                          <button type="button" class="action_action"><img src="images/icon-delete.svg"></button>
+                        </div>
+
+                        <button type="button" class="action_aceptar">Checkout</button>
+                  </div> -->
+
+                  <span class="subtitle mensaje">Your cart is empty</span>
+              </div><!--content_producto-->
+          </div><!--box_carrito-->
+
+          <div class="box_content_producto">
+              <div class="content">
+                <div class="box_galeria">
+                  <div class="box_imagen_grande">
+                      <img src="image-product-1.jpg" class="imagen_grande">
+                  </div><!--box_imagen_grande-->
+
+                  <div class="box_galeria_mini" id="contenedor_galeria_mini">
+                      <!-- <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini">
+                      <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini">
+                      <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini">
+                      <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini"> -->
+                  </div><!--box_galeria_mini-->
+                </div><!--box_galeria-->
+              </div><!--content-->
+
+              <div class="content_detalles" id="contenedor_detalles">
+                <!-- <div class="box_detalles_producto">
+                    <div class="header_title">
+                        <h2 class="title_producto">Sneaker Company</h2>
+                        <h2 class="subtitle_producto">Fall Limited Edition Sneakers</h2>
+                    </div>
+
+                    <div class="box">
+                      <div class="grupo_details">
+                        <p class="parrafo">These low-profile sneakers are your perfect casual wear companion. Featuring a 
+                        durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+                      </div>
+
+                      <div class="grupo_details">
+                        <span class="precio_details">125.00</span><span class="descuento">50%</span>
+                      </div>
+
+                      <div class="grupo_action">
+                        <div class="box_cantidad">
+                          <button type="button" class="action_cantidad"><img src="images/icon-minus.svg"></button>
+                          <span class="cantidad">0</span>
+                           <button type="button" class="action_cantidad"><img src="images/icon-plus.svg"></button>
+                        </div>
+
+                        <div class="box_action_aceptar">
+                          <button type="button" class="action_aceptar action_acepta">
+                          <span><img src="images/icon-cart.svg"></span>
+                          <span>Add to cart</span>
+                        </button>
+                        </div>
+                      </div>
+                    </div> -->
+                </div><!--box_detalles_producto-->
+              </div><!--content_detalles-->
+          </div><!--box_content_producto-->
+
+          <div class="ligthbox">
+            <div class="content_lightbox">
+              <div class="box_galeria">
+                <button type="button" class="close">
+                    <svg class="icono_close" width="14" height="15" xmlns="http://www.w3.org/2000/svg"><path d="m11.596.782 2.122 2.122L9.12 7.499l4.597 4.597-2.122 2.122L7 9.62l-4.595 4.597-2.122-2.122L4.878 7.5.282 2.904 2.404.782l4.595 4.596L11.596.782Z" fill="#69707D" fill-rule="evenodd"/></svg>
+                </button>
+
+                 <div class="box_action_carrusel">
+                      <button type="button" class="action_carrusel" data-action="prev"><img src="icon-previous.svg" class="icono_carrusel"></button>
+                      <button type="button" class="action_carrusel" data-action="next"><img src="icon-next.svg" class="icono_carrusel"></button>
+                    </div><!--box_action_carrusel-->
+                  <div class="content_carrusel">
+                     <div class="box_carrusel">
+                         <img src="image-product-1.jpg" class="imagen_grande imagen_ligthbox">
+                     </div><!--box_carrusel-->
+                      <div class="box_carrusel">
+                         <img src="image-product-2.jpg" class="imagen_grande">
+                     </div><!--box_carrusel-->
+                      <div class="box_carrusel">
+                         <img src="image-product-3.jpg" class="imagen_grande">
+                     </div><!--box_carrusel-->
+                  </div><!--content_carrusel-->
+
+                  <div class="box_galeria_mini" id="contenedor_galeria_mini">
+                      <!-- <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini">
+                      <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini">
+                      <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini">
+                      <img src="images/image-product-1-thumbnail.jpg" class="imagen_mini"> -->
+                  </div><!--box_galeria_mini-->
+                </div><!--box_galeria-->
+            </div><!--content_lightbox-->
+          </div><!--ligthbox-->
+    </main>
+  </div><!--wrapper-->
+</body>
+  <script defer src="index.js"></script>
+</html>
